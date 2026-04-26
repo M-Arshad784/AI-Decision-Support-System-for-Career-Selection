@@ -1,0 +1,293 @@
+Age,Gender,Education_Level,Degree_Field,Weekly_Hours,Skill_Level,Primary_Interest,Skills,Employment_Status,Monthly_Salary,Career_Path
+23,Female,Bachelor,IT,37,Fluent,IT,N/A,1,4533.08,Healthcare
+38,Male,Master's,Arts,37,Intermediate,Arts,N/A,1,5802.92,Finance
+23,Male,PhD,Engineering,10,Intermediate,Engineering,N/A,1,8018,Finance
+25,Female,PhD,Health,10,Fluent,Health,N/A,1,7173,Other
+24,Male,PhD,Engineering,19,Basic,Engineering,N/A,1,6897.67,Finance
+36,Female,Diploma,Engineering,17,Advanced,Engineering,N/A,1,2361.08,Healthcare
+32,Male,Diploma,Engineering,21,Fluent,Engineering,N/A,0,0,N/A
+32,Female,Master's,Business,14,Basic,Business,N/A,2,0,N/A
+29,Female,Master's,Social Sciences,9,Basic,Social Sciences,N/A,1,4959.58,Consulting
+38,Female,Master's,IT,1,Fluent,IT,N/A,1,4217,Education
+38,Female,Master's,Business,37,Fluent,Business,N/A,1,4639.75,Retail
+23,Female,Bachelor,IT,37,Advanced,IT,N/A,1,3165.25,Engineering
+35,Female,PhD,Health,10,Fluent,Health,N/A,2,0,N/A
+34,Female,Bachelor,Social Sciences,19,Intermediate,Social Sciences,N/A,2,0,N/A
+28,Female,Diploma,IT,17,Basic,IT,N/A,2,0,N/A
+28,Male,Bachelor,Health,21,Fluent,Health,N/A,2,0,N/A
+39,Female,Master's,Social Sciences,14,Intermediate,Social Sciences,N/A,1,4112.25,IT
+32,Female,Bachelor,Social Sciences,9,Advanced,Social Sciences,N/A,1,3622.08,Consulting
+34,Male,Master's,Business,1,Intermediate,Business,N/A,1,4835.25,Healthcare
+35,N/A,Senior Level,Healthcare,40,Expert,Healthcare,Pharmaceuticals,1,7250,Early years teacher
+32,N/A,Mid Level,Marketing,40,Advanced,Marketing,"Google Ads, SEO, Content Writing",1,4166.67,Counselling psychologist
+35,N/A,Mid Level,Healthcare,40,Expert,Healthcare,"Patient Care, Nursing, Medical Research, Pharmaceuticals",1,6416.67,Radio broadcast assistant
+40,N/A,Senior Level,Software,40,Expert,Software,Machine Learning,1,7500,"Designer, exhibition/display"
+25,N/A,Entry Level,Healthcare,40,Intermediate,Healthcare,"Nursing, Medical Research, Pharmaceuticals",1,9333.33,"Psychotherapist, dance movement"
+30,N/A,Mid Level,Finance,40,Advanced,Finance,"Financial Modeling, Risk Analysis",1,7750,Early years teacher
+24,N/A,Entry Level,Healthcare,40,Intermediate,Healthcare,Pharmaceuticals,1,8666.67,Academic librarian
+26,N/A,Entry Level,Software,40,Advanced,Software,"Java, Python",1,10250,Quantity surveyor
+45,N/A,Senior Level,Finance,40,Expert,Finance,"Python, SQL, Risk Analysis",1,8500,Archaeologist
+50,N/A,Senior Level,Manufacturing,40,Advanced,Manufacturing,Production Planning,1,5583.33,Mining engineer
+42,N/A,Senior Level,Finance,40,Expert,Finance,"Risk Analysis, SQL, Financial Modeling",1,7916.67,"Education officer, environmental"
+37,N/A,Senior Level,Finance,40,Expert,Finance,"Financial Modeling, SQL, Excel, Python",1,6916.67,Brewing technologist
+28,N/A,Entry Level,Marketing,40,Intermediate,Marketing,"Social Media, Content Writing, SEO",1,6583.33,Newspaper journalist
+29,N/A,Entry Level,Retail,40,Advanced,Retail,"Sales, Merchandising, Customer Service",1,12416.67,Chief Technology Officer
+33,N/A,Mid Level,Manufacturing,40,Expert,Manufacturing,"Supply Chain, Quality Control, Production Planning",1,8583.33,Accommodation manager
+27,N/A,Entry Level,Manufacturing,40,Intermediate,Manufacturing,"Quality Control, Production Planning",1,6500,Management consultant
+26,N/A,Entry Level,Finance,40,Basic,Finance,Excel,1,5416.67,Animator
+48,N/A,Senior Level,Software,40,Expert,Software,"Java, Python, C++",1,10000,Fitness centre manager
+44,N/A,Senior Level,Finance,40,Advanced,Finance,Risk Analysis,1,8250,Games developer
+21,N/A,Bachelor,Business Administration,35,Intermediate,Business,"Economics, Business Education",1,5833.33,BBA Graduate
+20,N/A,Bachelor,Event Management,35,Intermediate,Event Management,"Dancing, Singing, French, English, Designing",1,6666.67,BEM Graduate
+22,N/A,Bachelor,Law,35,Intermediate,Law,"Economics, Psychology, Reading, Yoga",1,7500,Law Graduate
+21,N/A,Bachelor,Journalism,35,Intermediate,Journalism,"Travelling, Economics, Content writing, Debating, Hindi, French, English",1,6666.67,BJMC Graduate
+22,N/A,Bachelor,Fashion Designing,35,Intermediate,Fashion,"Makeup, Designing",1,7500,BFD Graduate
+21,N/A,Bachelor,Business Studies,35,Intermediate,Business,"Accounting, Economics, Business Education",1,6666.67,BBS Graduate
+20,N/A,Bachelor,Travel & Tourism,35,Intermediate,Tourism,"Travelling, Photography, Geography, Other Language, Solving Puzzles",1,5833.33,BTTM Graduate
+21,N/A,Bachelor,Visual Arts,35,Intermediate,Arts,"Drawing, Video Game, Cartooning",1,6666.67,BVA Graduate
+22,N/A,Bachelor,History,35,Intermediate,History,"Researching, Architecture, Historic Collection, Economics, History, Reading, Hindi",1,7500,History Graduate
+21,N/A,Bachelor,Architecture,35,Intermediate,Architecture,"Drawing, Architecture, Physics, Mathematics, Designing, Literature, Astrology",1,8333.33,B.Arch Graduate
+20,N/A,Bachelor,Computer Applications,35,Intermediate,Computer Science,"Coding, Mathematics, Yoga",1,6666.67,BCA Graduate
+22,N/A,Bachelor,Information Technology,35,Intermediate,IT,"Teaching, Computer Parts, Researching",1,7500,B.Sc IT Graduate
+21,N/A,Bachelor,Nursing,35,Intermediate,Healthcare,"Animals, Teaching, Zoology, Biology, Doctor, Pharmisist",1,8333.33,B.Sc Nursing Graduate
+23,N/A,Bachelor,Pharmacy,35,Intermediate,Pharmacy,"Gardening, Researching, Botany, Chemistry, Biology, Pharmisist",1,9166.67,BPharma Graduate
+22,N/A,Bachelor,Dental Surgery,35,Intermediate,Dentistry,"Zoology, Biology, Doctor",1,8333.33,BDS Graduate
+21,N/A,Bachelor,Animation,35,Intermediate,Multimedia,"Drawing, Video Game, Photography, Designing, Listening Music",1,7500,Animation Graduate
+20,N/A,Bachelor,Applied Geology,35,Intermediate,Geology,"Travelling, Teaching, Architecture, Content writing",1,6666.67,Geology Graduate
+22,N/A,Bachelor,Physics,35,Intermediate,Physics,"Teaching, Researching, Physics",1,7500,Physics Graduate
+21,N/A,Bachelor,Chemistry,35,Intermediate,Chemistry,"Teaching, Researching, Chemistry",1,6666.67,Chemistry Graduate
+23,N/A,Bachelor,Mathematics,35,Intermediate,Mathematics,"Teaching, Researching, Mathematics, Yoga",1,7500,Mathematics Graduate
+22,N/A,Bachelor,Civil Engineering,35,Intermediate,Engineering,"Drawing, Architecture, Physics, Mathematics, Designing, Literature, Astrology",1,8333.33,Civil Engineering Graduate
+21,N/A,Bachelor,Computer Science Engineering,35,Intermediate,Engineering,"Coding, Mechanic Parts, Computer Parts, Physics, Mathematics, Engineering",1,9166.67,Computer Engineering Graduate
+20,N/A,Bachelor,Electrical Engineering,35,Intermediate,Engineering,"Electricity Components, Mechanic Parts, Physics, Mathematics, Engineering",1,8333.33,Electrical Engineering Graduate
+22,N/A,Bachelor,Mechanical Engineering,35,Intermediate,Engineering,"Mechanic Parts, Physics, Mathematics, Engineering",1,9166.67,Mechanical Engineering Graduate
+21,N/A,Bachelor,Commerce,35,Intermediate,Business,"Accounting, Economics, Business Education",1,6666.67,Commerce Graduate
+23,N/A,Bachelor,Economics,35,Intermediate,Economics,"Researching, Content writing",1,7500,Economics Graduate
+22,N/A,Bachelor,Hindi,35,Intermediate,Languages,"Reading, History, Hindi",1,6666.67,Hindi Graduate
+21,N/A,Bachelor,Education,35,Intermediate,Education,"Teaching, English, Hindi",1,7500,Education Graduate
+20,N/A,Bachelor,Zoology,35,Intermediate,Biology,"Gardening, Animals, Botany, Zoology, Biology",1,6666.67,Zoology Graduate
+22,N/A,Bachelor,Botany,35,Intermediate,Biology,"Gardening, Botany, Biology",1,7500,Botany Graduate
+21,N/A,Bachelor,Psychology,35,Intermediate,Psychology,"Researching, Yoga, Psychology, Hindi, French, English, Urdu, Solving Puzzles, Yoga",1,8333.33,Psychology Graduate
+23,N/A,Bachelor,Geography,35,Intermediate,Geography,"Travelling, Researching, History, Geography, Hindi",1,7500,Geography Graduate
+22,N/A,Bachelor,English,35,Intermediate,Literature,"Reading, Literature, English, Hindi, French, English, Urdu",1,8333.33,English Graduate
+21,N/A,Bachelor,Sociology,35,Intermediate,Social Sciences,"Researching, History, Sociology, Reading, Debating, Hindi",1,7500,Sociology Graduate
+20,N/A,Bachelor,Physical Education,35,Intermediate,Sports,"Exercise, Yoga, Engineering, Doctor, Pharmisist, Cycling, Knitting",1,6666.67,Physical Education Graduate
+21,N/A,Bachelor,Business Administration,35,Intermediate,Business,"Economics, Business Education, Yoga",1,5833.33,BBA Graduate
+20,N/A,Bachelor,Business Administration,35,Intermediate,Business,"Economics, Business Education, Yoga",1,5833.33,BBA Graduate
+22,N/A,Bachelor,Business Administration,35,Intermediate,Business,"Economics, Business Education, Yoga",1,6666.67,BBA Graduate
+21,N/A,Bachelor,Business Administration,35,Intermediate,Business,"Economics, Business Education, Yoga",1,5833.33,BBA Graduate
+23,N/A,Bachelor,Business Administration,35,Intermediate,Business,"Economics, Business Education, Yoga",1,6666.67,BBA Graduate
+22,N/A,Bachelor,Business Administration,35,Intermediate,Business,"Economics, Business Education, Yoga",1,7500,BBA Graduate
+21,N/A,Bachelor,Business Administration,35,Intermediate,Business,"Economics, Business Education, Yoga",1,6666.67,BBA Graduate
+20,N/A,Bachelor,Business Administration,35,Intermediate,Business,"Economics, Business Education, Yoga",1,5833.33,BBA Graduate
+22,N/A,Bachelor,Business Administration,35,Intermediate,Business,"Economics, Business Education, Yoga",1,6666.67,BBA Graduate
+21,N/A,Bachelor,Business Administration,35,Intermediate,Business,"Economics, Business Education, Yoga",1,7500,BBA Graduate
+20,N/A,Bachelor,Event Management,35,Intermediate,Event Management,"Dancing, Singing, French, English, Designing",1,5833.33,BEM Graduate
+21,N/A,Bachelor,Event Management,35,Intermediate,Event Management,"Dancing, Singing, French, English, Designing",1,6666.67,BEM Graduate
+22,N/A,Bachelor,Event Management,35,Intermediate,Event Management,"Dancing, Singing, French, English, Designing",1,7500,BEM Graduate
+21,N/A,Bachelor,Event Management,35,Intermediate,Event Management,"Dancing, Singing, French, English, Designing",1,6666.67,BEM Graduate
+23,N/A,Bachelor,Event Management,35,Intermediate,Event Management,"Dancing, Singing, French, English, Designing",1,7500,BEM Graduate
+22,N/A,Bachelor,Event Management,35,Intermediate,Event Management,"Dancing, Singing, French, English, Designing",1,8333.33,BEM Graduate
+21,N/A,Bachelor,Event Management,35,Intermediate,Event Management,"Dancing, Singing, French, English, Designing",1,7500,BEM Graduate
+20,N/A,Bachelor,Event Management,35,Intermediate,Event Management,"Dancing, Singing, French, English, Designing",1,6666.67,BEM Graduate
+22,N/A,Bachelor,Event Management,35,Intermediate,Event Management,"Dancing, Singing, French, English, Designing",1,7500,BEM Graduate
+21,N/A,Bachelor,Event Management,35,Intermediate,Event Management,"Dancing, Singing, French, English, Designing",1,8333.33,BEM Graduate
+20,N/A,Bachelor,Law,35,Intermediate,Law,"Economics, Psychology, Reading, Yoga",1,5833.33,Law Graduate
+21,N/A,Bachelor,Law,35,Intermediate,Law,"Economics, Psychology, Reading, Yoga",1,6666.67,Law Graduate
+22,N/A,Bachelor,Law,35,Intermediate,Law,"Economics, Psychology, Reading, Yoga",1,7500,Law Graduate
+21,N/A,Bachelor,Law,35,Intermediate,Law,"Economics, Psychology, Reading, Yoga",1,6666.67,Law Graduate
+23,N/A,Bachelor,Law,35,Intermediate,Law,"Economics, Psychology, Reading, Yoga",1,7500,Law Graduate
+22,N/A,Bachelor,Law,35,Intermediate,Law,"Economics, Psychology, Reading, Yoga",1,8333.33,Law Graduate
+21,N/A,Bachelor,Law,35,Intermediate,Law,"Economics, Psychology, Reading, Yoga",1,7500,Law Graduate
+20,N/A,Bachelor,Law,35,Intermediate,Law,"Economics, Psychology, Reading, Yoga",1,6666.67,Law Graduate
+22,N/A,Bachelor,Law,35,Intermediate,Law,"Economics, Psychology, Reading, Yoga",1,7500,Law Graduate
+21,N/A,Bachelor,Law,35,Intermediate,Law,"Economics, Psychology, Reading, Yoga",1,8333.33,Law Graduate
+30,N/A,Cybersecurity Analyst,Entertainment,40,Medium,Cybersecurity,UX/UI Design,1,9282.68,Cybersecurity Analyst
+32,N/A,Marketing Specialist,Technology,40,Medium,Marketing,Marketing,1,7816.05,Marketing Specialist
+28,N/A,AI Researcher,Technology,40,Medium,AI,UX/UI Design,1,8930.86,AI Researcher
+35,N/A,Sales Manager,Retail,40,Low,Sales,Project Management,1,7752.33,Sales Manager
+29,N/A,Cybersecurity Analyst,Entertainment,40,Low,Cybersecurity,JavaScript,1,7312.74,Cybersecurity Analyst
+31,N/A,UX Designer,Education,40,Medium,UX Design,Cybersecurity,1,8568.75,UX Designer
+34,N/A,HR Manager,Finance,40,Low,HR,Sales,1,8505.48,HR Manager
+33,N/A,Cybersecurity Analyst,Technology,40,Medium,Cybersecurity,Machine Learning,1,7217.28,Cybersecurity Analyst
+36,N/A,AI Researcher,Retail,40,High,AI,JavaScript,1,6251.32,AI Researcher
+38,N/A,Sales Manager,Finance,40,Medium,Sales,Python,1,7221.6,Sales Manager
+27,N/A,Software Engineer,Finance,40,High,Software,Python,1,8051.69,Software Engineer
+39,N/A,UX Designer,Finance,40,High,UX Design,Sales,1,8192.15,UX Designer
+40,N/A,HR Manager,Energy,40,High,HR,Project Management,1,5959.2,HR Manager
+37,N/A,Marketing Specialist,Energy,40,High,Marketing,Sales,1,8942.54,Marketing Specialist
+26,N/A,AI Researcher,Retail,40,Medium,AI,Data Analysis,1,9423.06,AI Researcher
+30,N/A,UX Designer,Technology,40,Medium,UX Design,UX/UI Design,1,7332.43,UX Designer
+32,N/A,UX Designer,Education,40,Medium,UX Design,Cybersecurity,1,7626.3,UX Designer
+28,N/A,Software Engineer,Energy,40,Low,Software,Python,1,8883.22,Software Engineer
+31,N/A,UX Designer,Technology,40,Medium,UX Design,Data Analysis,1,9163.21,UX Designer
+29,N/A,AI Researcher,Manufacturing,40,Low,AI,Machine Learning,1,9109.41,AI Researcher
+24,Male,Bachelor,Arts,37,Intermediate,Arts,N/A,1,5000,Arts Graduate
+22,Female,Bachelor,Education,37,Intermediate,Education,N/A,1,4166.67,Education Graduate
+22,Male,Bachelor,Business,10,Intermediate,Business,N/A,1,4166.67,Business Graduate
+24,Male,Bachelor,Science,10,Intermediate,Science,N/A,1,5000,Science Graduate
+18,Male,Bachelor,Education,19,Intermediate,Education,N/A,1,4166.67,Education Graduate
+20,Female,Bachelor,Business,17,Intermediate,Business,N/A,1,4166.67,Business Graduate
+19,Male,Bachelor,Arts,21,Intermediate,Arts,N/A,1,5833.33,Arts Graduate
+18,Male,Bachelor,Education,14,Intermediate,Education,N/A,1,4166.67,Education Graduate
+19,Male,Bachelor,Business,9,Intermediate,Business,N/A,1,5000,Business Graduate
+24,Female,Bachelor,Engineering,1,Intermediate,Engineering,N/A,1,5833.33,Engineering Graduate
+23,Male,Bachelor,Engineering,13,Intermediate,Engineering,N/A,1,4166.67,Engineering Graduate
+19,Male,Bachelor,Science,4,Intermediate,Science,N/A,1,3333.33,Science Graduate
+20,Male,Bachelor,Business,1,Intermediate,Business,N/A,1,4166.67,Business Graduate
+23,Male,Bachelor,Science,24,Intermediate,Science,N/A,1,5833.33,Science Graduate
+19,Male,Bachelor,Arts,34,Intermediate,Arts,N/A,1,4166.67,Arts Graduate
+19,Female,Bachelor,Business,21,Intermediate,Business,N/A,1,5833.33,Business Graduate
+23,Male,Bachelor,Education,5,Intermediate,Education,N/A,1,5000,Education Graduate
+19,Female,Bachelor,Business,29,Intermediate,Business,N/A,1,5833.33,Business Graduate
+21,Female,Bachelor,Arts,27,Intermediate,Arts,N/A,1,5000,Arts Graduate
+20,Female,Bachelor,Arts,4,Intermediate,Arts,N/A,1,4166.67,Arts Graduate
+21,Male,Bachelor,Computer Science,35,Strong,AI,"Python, SQL, Java",1,13333.33,Machine Learning Researcher
+20,Female,Bachelor,Computer Science,35,Average,Data Science,"Python, SQL",1,10666.67,Data Scientist
+22,Male,Bachelor,Computer Science,35,Strong,Software Development,"Python, SQL, Java",1,16000,Software Engineer
+21,Female,Bachelor,Computer Science,35,Weak,Web Development,"Java, SQL",1,13333.33,Web Developer
+23,Male,Bachelor,Computer Science,35,Average,Cybersecurity,"Java, Python",1,10666.67,Information Security Analyst
+22,Female,Bachelor,Computer Science,35,Strong,Machine Learning,"Python, SQL",1,16666.67,Machine Learning Engineer
+20,Male,Bachelor,Computer Science,35,Average,Database Management,"SQL, Python",1,11666.67,Database Administrator
+21,Female,Bachelor,Computer Science,35,Weak,Cloud Computing,"SQL, Java",1,13333.33,Cloud Solutions Architect
+23,Male,Bachelor,Computer Science,35,Average,Mobile App Development,"Java, Python",1,11666.67,Mobile App Developer
+22,Female,Bachelor,Computer Science,35,Weak,Computer Graphics,"Java, Python",1,11666.67,Graphics Programmer
+21,Male,Bachelor,Computer Science,35,Strong,AI,"Python, SQL, Java",1,13333.33,Machine Learning Researcher
+20,Female,Bachelor,Computer Science,35,Average,Data Science,"Python, SQL",1,10666.67,Data Scientist
+22,Male,Bachelor,Computer Science,35,Strong,Software Development,"Python, SQL, Java",1,16000,Software Engineer
+21,Female,Bachelor,Computer Science,35,Weak,Web Development,"Java, SQL",1,13333.33,Web Developer
+23,Male,Bachelor,Computer Science,35,Average,Cybersecurity,"Java, Python",1,10666.67,Information Security Analyst
+22,Female,Bachelor,Computer Science,35,Strong,Machine Learning,"Python, SQL",1,16666.67,Machine Learning Engineer
+20,Male,Bachelor,Computer Science,35,Average,Database Management,"SQL, Python",1,11666.67,Database Administrator
+21,Female,Bachelor,Computer Science,35,Weak,Cloud Computing,"SQL, Java",1,13333.33,Cloud Solutions Architect
+23,Male,Bachelor,Computer Science,35,Average,Mobile App Development,"Java, Python",1,11666.67,Mobile App Developer
+22,Female,Bachelor,Computer Science,35,Weak,Computer Graphics,"Java, Python",1,11666.67,Graphics Programmer
+21,Male,Bachelor,Computer Science,35,Strong,AI,"Python, SQL, Java",1,13333.33,Machine Learning Researcher
+20,Female,Bachelor,Computer Science,35,Average,Data Science,"Python, SQL",1,10666.67,Data Scientist
+22,Male,Bachelor,Computer Science,35,Strong,Software Development,"Python, SQL, Java",1,16000,Software Engineer
+21,Female,Bachelor,Computer Science,35,Weak,Web Development,"Java, SQL",1,13333.33,Web Developer
+23,Male,Bachelor,Computer Science,35,Average,Cybersecurity,"Java, Python",1,10666.67,Information Security Analyst
+22,Female,Bachelor,Computer Science,35,Strong,Machine Learning,"Python, SQL",1,16666.67,Machine Learning Engineer
+20,Male,Bachelor,Computer Science,35,Average,Database Management,"SQL, Python",1,11666.67,Database Administrator
+21,Female,Bachelor,Computer Science,35,Weak,Cloud Computing,"SQL, Java",1,13333.33,Cloud Solutions Architect
+23,Male,Bachelor,Computer Science,35,Average,Mobile App Development,"Java, Python",1,11666.67,Mobile App Developer
+22,Female,Bachelor,Computer Science,35,Weak,Computer Graphics,"Java, Python",1,11666.67,Graphics Programmer
+21,Male,Bachelor,Computer Science,35,Strong,AI,"Python, SQL, Java",1,13333.33,Machine Learning Researcher
+20,Female,Bachelor,Computer Science,35,Average,Data Science,"Python, SQL",1,10666.67,Data Scientist
+22,Male,Bachelor,Computer Science,35,Strong,Software Development,"Python, SQL, Java",1,16000,Software Engineer
+21,Female,Bachelor,Computer Science,35,Weak,Web Development,"Java, SQL",1,13333.33,Web Developer
+23,Male,Bachelor,Computer Science,35,Average,Cybersecurity,"Java, Python",1,10666.67,Information Security Analyst
+22,Female,Bachelor,Computer Science,35,Strong,Machine Learning,"Python, SQL",1,16666.67,Machine Learning Engineer
+20,Male,Bachelor,Computer Science,35,Average,Database Management,"SQL, Python",1,11666.67,Database Administrator
+21,Female,Bachelor,Computer Science,35,Weak,Cloud Computing,"SQL, Java",1,13333.33,Cloud Solutions Architect
+23,Male,Bachelor,Computer Science,35,Average,Mobile App Development,"Java, Python",1,11666.67,Mobile App Developer
+22,Female,Bachelor,Computer Science,35,Weak,Computer Graphics,"Java, Python",1,11666.67,Graphics Programmer
+21,Male,Bachelor,Computer Science,35,Strong,AI,"Python, SQL, Java",1,13333.33,Machine Learning Researcher
+20,Female,Bachelor,Computer Science,35,Average,Data Science,"Python, SQL",1,10666.67,Data Scientist
+22,Male,Bachelor,Computer Science,35,Strong,Software Development,"Python, SQL, Java",1,16000,Software Engineer
+21,Female,Bachelor,Computer Science,35,Weak,Web Development,"Java, SQL",1,13333.33,Web Developer
+23,Male,Bachelor,Computer Science,35,Average,Cybersecurity,"Java, Python",1,10666.67,Information Security Analyst
+22,Female,Bachelor,Computer Science,35,Strong,Machine Learning,"Python, SQL",1,16666.67,Machine Learning Engineer
+20,Male,Bachelor,Computer Science,35,Average,Database Management,"SQL, Python",1,11666.67,Database Administrator
+21,Female,Bachelor,Computer Science,35,Weak,Cloud Computing,"SQL, Java",1,13333.33,Cloud Solutions Architect
+23,Male,Bachelor,Computer Science,35,Average,Mobile App Development,"Java, Python",1,11666.67,Mobile App Developer
+22,Female,Bachelor,Computer Science,35,Weak,Computer Graphics,"Java, Python",1,11666.67,Graphics Programmer
+22,Male,MBA,Marketing & HR,40,Intermediate,Marketing,"Marketing, HR",1,4900,Placed
+23,Male,MBA,Marketing & Finance,40,Advanced,Finance,"Finance, Marketing",1,5523.33,Placed
+22,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,4816.67,Placed
+21,Male,MBA,Marketing & HR,40,Intermediate,HR,"HR, Marketing",0,0,Not Placed
+24,Male,MBA,Marketing & Finance,40,Advanced,Finance,"Finance, Marketing",1,4625,Placed
+22,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",0,0,Not Placed
+21,Female,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",0,0,Not Placed
+23,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,5178.33,Placed
+24,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,5107.5,Placed
+22,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",0,0,Not Placed
+23,Male,MBA,Marketing & HR,40,Intermediate,HR,"HR, Marketing",1,5070.83,Placed
+24,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,5308.33,Placed
+21,Female,MBA,Marketing & HR,40,Intermediate,HR,"HR, Marketing",0,0,Not Placed
+24,Female,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,5719.17,Placed
+22,Male,MBA,Marketing & HR,40,Intermediate,HR,"HR, Marketing",0,0,Not Placed
+24,Female,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,5388.33,Placed
+23,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,5211.67,Placed
+22,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",0,0,Not Placed
+23,Female,MBA,Marketing & HR,40,Intermediate,HR,"HR, Marketing",0,0,Not Placed
+22,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,4725,Placed
+22,Male,MBA,Marketing & HR,40,Intermediate,HR,"HR, Marketing",1,4725,Placed
+22,Female,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,5785,Placed
+23,Female,MBA,Marketing & HR,40,Intermediate,HR,"HR, Marketing",1,5734.17,Placed
+24,Female,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,5301.67,Placed
+24,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,5865.83,Placed
+22,Female,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",0,0,Not Placed
+24,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,4795.83,Placed
+23,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,5568.33,Placed
+24,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,5345.83,Placed
+22,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",0,0,Not Placed
+22,Male,MBA,Marketing & HR,40,Intermediate,HR,"HR, Marketing",1,4725,Placed
+22,Male,MBA,Marketing & HR,40,Intermediate,HR,"HR, Marketing",0,0,Not Placed
+23,Female,MBA,Marketing & HR,40,Intermediate,HR,"HR, Marketing",1,5184.17,Placed
+23,Female,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,5363.33,Placed
+22,Male,MBA,Marketing & HR,40,Intermediate,HR,"HR, Marketing",0,0,Not Placed
+24,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,5228.33,Placed
+22,Male,MBA,Marketing & HR,40,Intermediate,HR,"HR, Marketing",0,0,Not Placed
+23,Female,MBA,Marketing & HR,40,Intermediate,HR,"HR, Marketing",1,4622.5,Placed
+23,Female,MBA,Marketing & HR,40,Intermediate,HR,"HR, Marketing",1,4738.33,Placed
+21,Male,MBA,Marketing & HR,40,Intermediate,HR,"HR, Marketing",0,0,Not Placed
+24,Female,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,5118.33,Placed
+24,Female,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,5184.17,Placed
+21,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",0,0,Not Placed
+24,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,5228.33,Placed
+24,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,5808.33,Placed
+23,Female,MBA,Marketing & HR,40,Intermediate,HR,"HR, Marketing",0,0,Not Placed
+24,Female,MBA,Marketing & HR,40,Intermediate,HR,"HR, Marketing",0,0,Not Placed
+22,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,4500.83,Placed
+23,Male,MBA,Marketing & Finance,40,Intermediate,Finance,"Finance, Marketing",1,5705,Placed
+21,Female,MBA,Marketing & HR,40,Intermediate,HR,"HR, Marketing",0,0,Not Placed
+25,Female,Master's,Data Science,40,Advanced,Data Analytics,"Python, R, SQL, Statistics",1,7500,Data Analyst
+27,Male,PhD,Neuroscience,45,Expert,Brain Research,"MATLAB, Python, Statistics",1,9166.67,Neuroscientist
+29,Female,Bachelor,Environmental Science,35,Intermediate,Sustainability,"GIS, Data Analysis",1,5833.33,Environmental Consultant
+31,Male,Master's,Public Health,40,Advanced,Epidemiology,"Statistics, Research Methods",1,6666.67,Epidemiologist
+24,Female,Bachelor,Graphic Design,35,Intermediate,Design,"Adobe Creative Suite, UI/UX",1,5000,Graphic Designer
+26,Male,Diploma,Automotive Tech,40,Advanced,Automotive,"Mechanical Repair, Diagnostics",1,4166.67,Automotive Technician
+28,Female,Bachelor,Nutrition,35,Intermediate,Dietetics,"Food Science, Biology",1,5416.67,Nutritionist
+30,Male,Master's,Finance,45,Expert,Investment Banking,"Financial Modeling, Excel",1,12500,Investment Banker
+22,Female,Bachelor,Hospitality,35,Intermediate,Hotel Management,"Customer Service, Operations",1,3750,Hotel Manager
+25,Male,Bachelor,Agriculture,35,Intermediate,Agribusiness,"Crop Science, Business",1,4583.33,Agricultural Manager
+27,Female,Master's,Linguistics,40,Advanced,Language Research,"Python, NLP, Statistics",1,6250,Computational Linguist
+29,Male,PhD,Physics,50,Expert,Quantum Computing,"Python, MATLAB, Quantum Physics",1,10000,Quantum Researcher
+23,Female,Bachelor,Music,35,Intermediate,Performance,"Piano, Music Theory",1,4166.67,Music Teacher
+26,Male,Diploma,Plumbing,40,Advanced,Construction,"Plumbing Systems, Blueprint Reading",1,5416.67,Plumber
+28,Female,Bachelor,Political Science,35,Intermediate,Public Policy,"Research, Writing, Analysis",1,5000,Policy Analyst
+32,Male,Master's,Urban Planning,40,Advanced,City Development,"GIS, AutoCAD, Public Policy",1,7083.33,Urban Planner
+24,Female,Bachelor,Theater Arts,35,Intermediate,Performance,"Acting, Directing, Stage Management",1,3750,Theater Director
+27,Male,Bachelor,Sports Science,35,Intermediate,Athletic Training,"Exercise Physiology, Anatomy",1,4583.33,Athletic Trainer
+30,Female,Master's,Library Science,40,Advanced,Information Management,"Cataloging, Research, Digital Archives",1,5833.33,Librarian
+33,Male,PhD,Chemistry,45,Expert,Materials Science,"Lab Techniques, Analysis",1,9166.67,Materials Scientist
+25,Female,Bachelor,Interior Design,35,Intermediate,Design,"AutoCAD, 3D Modeling, Color Theory",1,5416.67,Interior Designer
+28,Male,Diploma,Electrical,40,Advanced,Electrical Systems,"Wiring, Circuits, Safety Codes",1,5833.33,Electrician
+26,Female,Bachelor,Anthropology,35,Intermediate,Cultural Research,"Fieldwork, Ethnography, Writing",1,4583.33,Anthropologist
+29,Male,Master's,Statistics,40,Advanced,Data Analysis,"R, Python, Statistical Modeling",1,7916.67,Statistician
+31,Female,PhD,Biology,45,Expert,Genetics,"Lab Techniques, DNA Sequencing",1,9166.67,Geneticist
+22,Male,Bachelor,Film Studies,35,Intermediate,Film Production,"Editing, Directing, Cinematography",1,4166.67,Film Editor
+24,Female,Diploma,Cosmetology,35,Intermediate,Beauty,"Hair Styling, Makeup, Skincare",1,3333.33,Cosmetologist
+27,Male,Bachelor,International Relations,35,Intermediate,Diplomacy,"Languages, Political Analysis",1,5416.67,Diplomat
+30,Female,Master's,Social Work,40,Advanced,Counseling,"Therapy Techniques, Case Management",1,5833.33,Social Worker
+34,Male,PhD,Economics,45,Expert,Macroeconomic Policy,"Econometrics, Statistics, Policy Analysis",1,10833.33,Economic Advisor
+23,Female,Bachelor,Dance,35,Intermediate,Performance,"Choreography, Dance Techniques",1,3750,Dance Instructor
+26,Male,Diploma,HVAC,40,Advanced,Climate Control,"Heating Systems, Refrigeration",1,5833.33,HVAC Technician
+28,Female,Bachelor,Communications,35,Intermediate,Public Relations,"Writing, Media Relations, Social Media",1,5000,PR Specialist
+32,Male,Master's,Cybersecurity,40,Advanced,Information Security,"Network Security, Ethical Hacking",1,9583.33,Cybersecurity Analyst
+25,Female,Bachelor,Marine Biology,35,Intermediate,Ocean Research,"Diving, Marine Ecology, Data Collection",1,5000,Marine Biologist
+29,Male,Bachelor,Aviation,35,Intermediate,Flight Operations,"Pilot Training, Navigation, Safety",1,8333.33,Commercial Pilot
+31,Female,Master's,Psychology,40,Advanced,Clinical Psychology,"Therapy, Assessment, Research",1,7083.33,Clinical Psychologist
+35,Male,PhD,Mathematics,45,Expert,Theoretical Math,"Advanced Calculus, Proof Writing",1,10000,Mathematician
+24,Female,Bachelor,Fashion Merchandising,35,Intermediate,Retail Buying,"Trend Analysis, Inventory Management",1,4583.33,Fashion Buyer
+27,Male,Diploma,Welding,40,Advanced,Metal Fabrication,"Welding Techniques, Blueprint Reading",1,6250,Welder
+26,Female,Bachelor,Public Relations,35,Intermediate,Media Relations,"Writing, Event Planning, Crisis Management",1,5416.67,PR Manager
+30,Male,Master's,Biotechnology,40,Advanced,Pharmaceutical Research,"Lab Techniques, Molecular Biology",1,7916.67,Biotech Researcher
+33,Female,PhD,Astronomy,45,Expert,Space Research,"Telescope Operation, Data Analysis",1,9166.67,Astronomer
+22,Male,Bachelor,Game Design,35,Intermediate,Game Development,"Unity, C#, 3D Modeling",1,5833.33,Game Developer
+25,Female,Diploma,Medical Assistant,35,Intermediate,Healthcare,"Patient Care, Medical Terminology",1,3333.33,Medical Assistant
+28,Male,Bachelor,Criminal Justice,35,Intermediate,Law Enforcement,"Criminal Law, Investigation Techniques",1,5416.67,Police Officer
+31,Female,Master's,Education,40,Advanced,Curriculum Development,"Teaching Methods, Assessment Design",1,6250,Curriculum Developer
+36,Male,PhD,Philosophy,45,Expert,Ethical Theory,"Critical Thinking, Writing, Analysis",1,7500,Philosophy Professor
+23,Female,Bachelor,Photography,35,Intermediate,Visual Arts,,,,
